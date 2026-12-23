@@ -13,9 +13,10 @@
 | Project | What it is |
 |---|---|
 | **[analytics-skills](https://github.com/samwedll/analytics-skills)** | Claude Code plugin — *predict-then-query* rigor gates + a calibration DB that stops confident-but-wrong AI analysis. MIT. |
-| **[sentinel](https://github.com/samwedll/sentinel)** | Agentic npm supply-chain defense — detect → triage → act, with Claude as the triage agent. MIT. |
-| **[humboldt.fish](https://humboldt.fish)** | Live marine go/no-go decision-support fusing NOAA buoy, forecast & tide feeds. SvelteKit + Cloudflare. ([code](https://github.com/samwedll/humboldt-fish)) |
-| **Casino Marketing Platform** | Multi-tenant SaaS in production — Nuxt + Express + Prisma/Postgres, org-scoped isolation. *(private)* |
+| **sentinel** | Agentic npm supply-chain defense — detect → triage → act, with Claude as the triage agent. *(private, walkthrough on request)* |
+| **[humboldt.fish](https://humboldt.fish)** | Live marine go/no-go decision-support fusing NOAA buoy, forecast & tide feeds. SvelteKit + Cloudflare. |
+| **[Restaurant Menu Studio](https://www.restaurantmenustudio.com)** | Live SaaS, free and paid tiers — in use at Blue Lake Casino's restaurants. Next.js + TypeScript + Postgres. |
+| **[Casino Marketing Platform](https://casinomarketingplatform.com)** | Multi-tenant SaaS in production — Nuxt + Express + Prisma/Postgres, org-scoped isolation. |
 
 ### Stack
 
